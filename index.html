@@ -1,0 +1,503 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Infographie : Scolariser les élèves avec TDA/H</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+   <style>
+       body {
+           font-family: 'Cormorant Garamond', serif;
+       }
+       .title-style {
+           color: #8B0000; /* Rouge foncé */
+           font-weight: 700;
+           font-size: 1.75rem;
+           line-height: 2.25rem;
+       }
+       .content-style {
+           color: black;
+           font-size: 1.125rem;
+           line-height: 1.75rem;
+       }
+       .collapsible-content {
+           max-height: 0;
+           overflow: hidden;
+           transition: max-height 0.5s ease-out;
+       }
+       .quiz-feedback {
+           display: none;
+           padding: 0.5rem;
+           margin-top: 0.5rem;
+           border-radius: 0.375rem;
+       }
+       .quiz-feedback.correct {
+           color: #155724;
+           background-color: #d4edda;
+           border: 1px solid #c3e6cb;
+       }
+       .quiz-feedback.incorrect {
+           color: #721c24;
+           background-color: #f8d7da;
+           border: 1px solid #f5c6cb;
+       }
+   </style>
+</head>
+<body class="bg-gray-50">
+   <div class="container mx-auto p-4 md:p-8">
+       <header class="text-center mb-12">
+           <h1 class="text-4xl md:text-5xl font-bold" style="color: #8B0000;">Scolariser les élèves présentant un TDA/H</h1>
+           <p class="text-xl mt-2 text-gray-700">Un guide interactif pour un partenariat efficace</p>
+       </header>
+
+
+       <main class="space-y-6">
+           <!-- Section 1: Définition -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">1. Qu'est-ce que le TDA/H ?</h2>
+                   <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>Le trouble du déficit de l’attention avec ou sans hyperactivité (TDA/H) n'est pas seulement un trouble de l'attention. C'est un trouble du neurodéveloppement qui affecte la capacité d'une personne à réguler :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4">
+                           <li><strong>L'attention :</strong> Difficulté à maintenir sa concentration, à résister aux distractions.</li>
+                           <li><strong>Le comportement :</strong> Hyperactivité (agitation motrice) et impulsivité (agir sans réfléchir).</li>
+                           <li><strong>Les émotions :</strong> Réponses émotionnelles qui peuvent paraître disproportionnées.</li>
+                       </ul>
+                       <p class="mt-2">Il s'agit donc d'un trouble de l'<strong>autorégulation</strong>, qui a des répercussions importantes sur les apprentissages et la vie sociale.</p>
+                   </div>
+                   <!-- Quiz Section 1 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Le TDA/H est avant tout un trouble de :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q1" value="a"> L'intelligence</label><br>
+                                   <label><input type="radio" name="q1" value="b"> L'autorégulation</label><br>
+                                   <label><input type="radio" name="q1" value="c"> La mémoire</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Correct ! Le TDA/H est un trouble de l'autorégulation qui affecte l'attention, le comportement et les émotions."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. L'hyperactivité est-elle toujours présente dans le TDA/H ?</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q2" value="a"> Oui, c'est le symptôme principal.</label><br>
+                                   <label><input type="radio" name="q2" value="b"> Non, il existe des formes sans hyperactivité (TDA).</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Exact. Le trouble peut se manifester avec une prédominance d'inattention, sans hyperactivité visible."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 2: Obstacles -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">2. Principaux obstacles à la scolarisation</h2>
+                   <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                        <p>Les élèves avec un TDA/H font face à de nombreux défis en classe :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>Difficultés attentionnelles :</strong> Se perdre dans les consignes, ne pas identifier l'information importante, se laisser distraire.</li>
+                           <li><strong>Difficultés motivationnelles :</strong> Peiner à démarrer une tâche jugée peu gratifiante et à la mener jusqu'au bout.</li>
+                           <li><strong>Hyperactivité :</strong> Besoin constant de bouger, agitation sur sa chaise, manipulations d'objets.</li>
+                           <li><strong>Régulation émotionnelle :</strong> Crises, "bouderies", défiance envers l'autorité.</li>
+                           <li><strong>Régulation comportementale :</strong> Prises de parole inopinées, impulsivité dans les réponses.</li>
+                           <li><strong>Estime de soi :</strong> Dévalorisation fréquente, anxiété de performance.</li>
+                           <li><strong>Relations sociales :</strong> Incompréhension par les pairs, sentiment de rejet, isolement.</li>
+                       </ul>
+                   </div>
+                   <!-- Quiz Section 2 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Une difficulté à commencer une tâche peu intéressante relève principalement de la régulation :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q3" value="a"> Émotionnelle</label><br>
+                                   <label><input type="radio" name="q3" value="b"> Comportementale</label><br>
+                                   <label><input type="radio" name="q3" value="c"> Motivationnelle</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="c" data-feedback="C'est juste. Les circuits de la récompense et de la motivation sont affectés, rendant l'initiation des tâches difficiles."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. L'impulsivité en classe peut se manifester par :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q4" value="a"> Des prises de parole inopinées.</label><br>
+                                   <label><input type="radio" name="q4" value="b"> Un refus de travailler.</label><br>
+                                   <label><input type="radio" name="q4" value="c"> Une lenteur excessive.</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="a" data-feedback="Correct. L'impulsivité est une difficulté à inhiber une réponse automatique, comme répondre avant d'être interrogé."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 3: Modalités de scolarisation -->
+            <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">3. Modalités de scolarisation et cadre légal</h2>
+                    <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>Le cadre de l'<strong>école inclusive</strong>, renforcé par plusieurs lois (notamment 2005, 2013, 2019), vise à scolariser tous les élèves en milieu ordinaire. Plusieurs parcours sont possibles :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>Classe ordinaire :</strong> C'est le lieu de scolarisation de référence. Des adaptations sont mises en place selon les besoins de l'élève.</li>
+                           <li><strong>Dispositifs ULIS (Unités Localisées pour l'Inclusion Scolaire) :</strong> Intégrées aux écoles et collèges, elles permettent des regroupements pédagogiques en petit groupe avec un enseignant spécialisé, tout en suivant une partie des cours en classe ordinaire.</li>
+                           <li><strong>Accompagnement par des services médico-sociaux (SESSAD, ITEP) :</strong> Ces services interviennent directement dans l'école pour proposer des rééducations.</li>
+                       </ul>
+                       <p class="mt-4 font-semibold">Égalité, Équité, Inclusion :</p>
+                       <p>L'objectif n'est pas de donner la même chose à tout le monde (égalité), mais de donner à chacun ce dont il a besoin pour réussir (équité), afin que tous puissent participer pleinement (inclusion).</p>
+                   </div>
+                    <!-- Quiz Section 3 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Le principe de l'école inclusive favorise la scolarisation en :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q5" value="a"> Milieu spécialisé</label><br>
+                                   <label><input type="radio" name="q5" value="b"> Milieu ordinaire</label><br>
+                                   <label><input type="radio" name="q5" value="c"> Enseignement à distance</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="C'est exact. La loi privilégie la scolarisation en classe ordinaire comme lieu de référence."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. Offrir un ordinateur à un élève dysgraphique relève de :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q6" value="a"> L'égalité</label><br>
+                                   <label><input type="radio" name="q6" value="b"> L'équité</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Bien vu ! C'est de l'équité : on fournit un outil spécifique pour compenser un désavantage et donner les mêmes chances de réussite."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 4: Documents -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">4. Les documents d'aide à la scolarisation</h2>
+                   <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>Plusieurs plans peuvent être mis en place pour formaliser les aides. Ils sont regroupés dans le <strong>Livret de Parcours Inclusif (LPI)</strong>.</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>PAP (Plan d'Accompagnement Personnalisé) :</strong> Pour les troubles des apprentissages durables (comme le TDA/H). Il définit les adaptations pédagogiques.</li>
+                           <li><strong>PAI (Projet d'Accueil Individualisé) :</strong> Pour les élèves avec des pathologies chroniques. Concerne principalement la santé.</li>
+                           <li><strong>PPS (Projet Personnalisé de Scolarisation) :</strong> Pour les élèves en situation de handicap reconnue par la MDPH. Il peut inclure une aide humaine (AESH).</li>
+                       </ul>
+                   </div>
+                    <!-- Quiz Section 4 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Un élève TDA/H sans reconnaissance MDPH peut bénéficier d'un :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q7" value="a"> PPS</label><br>
+                                   <label><input type="radio" name="q7" value="b"> PAI</label><br>
+                                   <label><input type="radio" name="q7" value="c"> PAP</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="c" data-feedback="Correct. Le PAP est spécifiquement conçu pour les troubles des apprentissages sans qu'une reconnaissance de handicap soit nécessaire."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. L'attribution d'une AESH est formalisée dans le :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q8" value="a"> PPS</label><br>
+                                   <label><input type="radio" name="q8" value="b"> PPRE</label><br>
+                                   <label><input type="radio" name="q8" value="c"> PAP</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="a" data-feedback="C'est juste. Le PPS, validé par la MDPH, est le document qui définit les besoins de compensation, y compris l'aide humaine."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 5: Apprentissage auto-régulé -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">5. L'enjeu de l'apprentissage auto-régulé</h2>
+                    <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>L'apprentissage auto-régulé, c'est la capacité d'un élève à être un acteur conscient et stratégique de son propre apprentissage. C'est un processus cyclique qui demande de lourds efforts aux fonctions exécutives, ce qui le rend particulièrement difficile pour les élèves avec un TDA/H.</p>
+                       <p class="mt-2">Ce cycle se déroule en trois phases :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>Phase de planification (Avant) :</strong> L'élève analyse la tâche, se fixe un objectif clair ("Qu'est-ce que je dois faire ?") et choisit une stratégie pour y arriver.</li>
+                           <li><strong>Phase de performance (Pendant) :</strong> L'élève met en œuvre sa stratégie, maintient sa concentration, et s'auto-observe ("Est-ce que je suis en train de faire ce que j'avais prévu ?").</li>
+                           <li><strong>Phase d'auto-réflexion (Après) :</strong> L'élève évalue le résultat ("Est-ce que mon plan a fonctionné ?"), analyse ses réussites et ses erreurs, et ajuste sa stratégie pour la prochaine fois.</li>
+                       </ul>
+                       <p class="mt-4 font-semibold">Ces étapes, qui semblent automatiques pour beaucoup, doivent être enseignées de manière explicite aux élèves avec un TDA/H.</p>
+                   </div>
+                   <!-- Quiz Section 5 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. La première étape du cycle d'apprentissage auto-régulé est :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q9" value="a"> L'auto-réflexion</label><br>
+                                   <label><input type="radio" name="q9" value="b"> La planification</label><br>
+                                   <label><input type="radio" name="q9" value="c"> La performance</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Correct. Tout commence par l'analyse de la tâche et la définition d'un plan."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. L'apprentissage auto-régulé est difficile pour les élèves avec TDA/H car il sollicite fortement :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q10" value="a"> Leurs connaissances académiques</label><br>
+                                   <label><input type="radio" name="q10" value="b"> Leurs compétences sociales</label><br>
+                                   <label><input type="radio" name="q10" value="c"> Leurs fonctions exécutives</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="c" data-feedback="Exact. La planification, l'organisation et l'auto-évaluation sont des fonctions exécutives qui leur demandent un effort considérable."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 6: Charge Cognitive -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">6. Comprendre la théorie de la charge cognitive</h2>
+                    <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>La mémoire de travail, essentielle pour apprendre, a une capacité limitée. La <strong>charge cognitive</strong> est la quantité d'informations qu'elle doit traiter à un moment donné. Chez les élèves avec TDA/H, cette mémoire est souvent surchargée, ce qui mène à une perte de concentration et à des difficultés.</p>
+                       <p class="mt-2">Il existe plusieurs types de charges :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>Charge intrinsèque :</strong> La difficulté inhérente à la tâche elle-même.</li>
+                           <li><strong>Charge extrinsèque (ou parasite) :</strong> La charge inutile générée par la manière dont l'information est présentée (consignes confuses, environnement bruyant). <strong>C'est sur celle-ci que l'enseignant peut agir.</strong></li>
+                           <li><strong>Charge essentielle :</strong> L'effort mental réellement consacré à l'apprentissage.</li>
+                       </ul>
+                       <p class="mt-4 font-semibold">L'objectif est de réduire la charge extrinsèque pour libérer de l'espace mental et permettre à l'élève de se concentrer sur la charge essentielle.</p>
+                   </div>
+                   <!-- Quiz Section 6 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Sur quel type de charge cognitive l'enseignant a-t-il le plus d'influence ?</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q11" value="a"> La charge intrinsèque</label><br>
+                                   <label><input type="radio" name="q11" value="b"> La charge extrinsèque</label><br>
+                                   <label><input type="radio" name="q11" value="c"> La charge essentielle</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Tout à fait ! La charge extrinsèque dépend directement de la manière dont la leçon est conçue et présentée."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. Un document surchargé d'images inutiles augmente la charge :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q12" value="a"> Intrinsèque</label><br>
+                                   <label><input type="radio" name="q12" value="b"> Essentielle</label><br>
+                                   <label><input type="radio" name="q12" value="c"> Extrinsèque</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="c" data-feedback="Exact. C'est un effort de traitement inutile qui parasite l'apprentissage."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+           <!-- Section 7: Stratégies -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">7. Stratégies pédagogiques pour une école inclusive</h2>
+                    <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                        <p>L'approche la plus efficace est celle de la <strong>Conception Universelle de l'Enseignement (CUE)</strong> : penser la pédagogie en amont pour qu'elle soit accessible à tous.</p>
+                       <p class="mt-3 font-semibold">Soutenir la gestion des émotions et de l'hyperactivité :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4">
+                           <li><strong>Cadre sécurisant :</strong> Établir des routines claires, prévisibles et affichées.</li>
+                           <li><strong>Coin calme et autorégulation :</strong> Permettre à l'élève de s'isoler pour gérer une surcharge émotionnelle ou sensorielle.</li>
+                           <li><strong>Assises flexibles et pauses motrices :</strong> Canaliser le besoin de mouvement.</li>
+                       </ul>
+                       <p class="mt-3 font-semibold">Diminuer la charge cognitive et soutenir l'attention :</p>
+                        <ul class="list-disc list-inside mt-2 pl-4">
+                           <li><strong>Environnement épuré :</strong> Réduire les distractions visuelles et sonores.</li>
+                           <li><strong>Consignes optimisées :</strong> Une seule consigne à la fois, courte et illustrée. Faire reformuler.</li>
+                           <li><strong>Fractionner les tâches :</strong> Découper un long exercice en petites étapes.</li>
+                           <li><strong>Supports visuels clairs :</strong> Listes à cocher, timers visuels, codes couleurs.</li>
+                       </ul>
+                   </div>
+                    <!-- Quiz Section 7 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. Découper un exercice en 3 étapes est une stratégie pour :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q13" value="a"> Augmenter la motivation</label><br>
+                                   <label><input type="radio" name="q13" value="b"> Gérer la charge intrinsèque</label><br>
+                                   <label><input type="radio" name="q13" value="c"> Évaluer l'élève</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Oui ! Fractionner permet de gérer la complexité inhérente à la tâche sans la surcharger."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. Faire reformuler une consigne par un élève permet de :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q14" value="a"> Vérifier sa compréhension et renforcer la mémorisation.</label><br>
+                                   <label><input type="radio" name="q14" value="b"> Perdre du temps.</label><br>
+                                   <label><input type="radio" name="q14" value="c"> Le mettre en difficulté.</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="a" data-feedback="Exactement. C'est une étape clé pour s'assurer que l'information a bien été traitée en mémoire de travail."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+          
+           <!-- Section 8: CUE -->
+           <div class="bg-white rounded-lg shadow-md p-6">
+               <div class="collapsible-trigger cursor-pointer flex justify-between items-center">
+                   <h2 class="title-style">8. Approfondir la Conception Universelle de l'Enseignement (CUE)</h2>
+                    <span class="transform transition-transform duration-300 text-3xl" style="color: #8B0000;">+</span>
+               </div>
+               <div class="collapsible-content">
+                   <div class="content-style mt-4">
+                       <p>La CUE est une approche proactive qui ne vise pas à créer une solution unique pour tous, mais plutôt à concevoir des environnements d'apprentissage flexibles qui peuvent s'adapter aux différences individuelles. Elle repose sur trois principes clés :</p>
+                       <ul class="list-disc list-inside mt-2 pl-4 space-y-2">
+                           <li><strong>Accessibilité dès la conception :</strong> Anticiper la diversité des élèves et les obstacles potentiels dès la planification d'une leçon.</li>
+                           <li><strong>Flexibilité et options multiples :</strong> Fournir différentes manières de présenter l'information, d'agir et de s'exprimer (écrit, oral, projet).</li>
+                           <li><strong>Engagement pour tous :</strong> Susciter l'intérêt en offrant des choix, en rendant les apprentissages pertinents et en proposant des défis adaptés.</li>
+                       </ul>
+                       <p class="mt-4 font-semibold">Bénéfices étendus :</p>
+                       <p>En retirant les barrières à l'apprentissage, la CUE ne bénéficie pas seulement aux élèves avec un TDA/H, mais à toute la classe. Elle favorise l'autonomie et réduit la stigmatisation.</p>
+                   </div>
+                    <!-- Quiz Section 8 -->
+                   <div class="mt-6 border-t-2 border-dashed border-gray-300 pt-4">
+                       <h3 class="font-bold text-lg" style="color: #8B0000;">Testez vos connaissances</h3>
+                       <form class="quiz-form mt-2 space-y-4 text-black">
+                           <div>
+                               <p class="font-semibold">1. La CUE consiste à créer des adaptations...</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q15" value="a"> ... après avoir constaté une difficulté.</label><br>
+                                   <label><input type="radio" name="q15" value="b"> ... en amont, dès la conception du cours.</label><br>
+                                   <label><input type="radio" name="q15" value="c"> ... seulement pour les élèves avec un PPS.</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="C'est le principe fondamental de la CUE : être proactif plutôt que réactif."></div>
+                           </div>
+                            <div>
+                               <p class="font-semibold">2. La CUE bénéficie à :</p>
+                               <div class="pl-4">
+                                   <label><input type="radio" name="q16" value="a"> Uniquement les élèves avec TDA/H.</label><br>
+                                   <label><input type="radio" name="q16" value="b"> Tous les élèves de la classe.</label><br>
+                                   <label><input type="radio" name="q16" value="c"> Uniquement les élèves en difficulté.</label><br>
+                               </div>
+                               <div class="quiz-feedback" data-correct="b" data-feedback="Absolument. Une pédagogie plus claire, flexible et engageante est profitable à tous."></div>
+                           </div>
+                           <button type="button" class="quiz-submit bg-red-900 text-white font-bold py-2 px-4 rounded hover:bg-red-800">Vérifier</button>
+                       </form>
+                   </div>
+               </div>
+           </div>
+
+
+       </main>
+
+
+       <footer class="text-center mt-12 text-gray-600 text-lg space-y-4">
+           <a href="https://drive.google.com/file/d/14z7b2pS9kWpzzfKqQfR6F3sNl1SfBIB3/view?usp=sharing" target="_blank" class="inline-block bg-red-900 text-white font-bold py-2 px-6 rounded hover:bg-red-800 transition-colors duration-300">
+               Télécharger le document original
+           </a>
+           <p class="font-semibold">Anthony Godin</p>
+           <p>
+               <a href="mailto:anthony.alex.godin@gmail.com" class="text-red-900 hover:underline">anthony.alex.godin@gmail.com</a>
+           </p>
+       </footer>
+   </div>
+
+
+   <script>
+       // --- Script pour les sections dépliables ---
+       document.querySelectorAll('.collapsible-trigger').forEach(trigger => {
+           trigger.addEventListener('click', function() {
+               const content = this.nextElementSibling;
+               const icon = this.querySelector('span');
+               const isOpen = content.style.maxHeight;
+
+
+               // Fermer toutes les sections
+               document.querySelectorAll('.collapsible-content').forEach(item => {
+                   item.style.maxHeight = null;
+                   item.previousElementSibling.querySelector('span').classList.remove('rotate-45');
+               });
+
+
+               // Ouvrir ou fermer la section cliquée
+               if (!isOpen) {
+                   content.style.maxHeight = content.scrollHeight + "px";
+                   icon.classList.add('rotate-45');
+               }
+           });
+       });
+
+
+       // --- Script pour les Quiz ---
+       document.querySelectorAll('.quiz-submit').forEach(button => {
+           button.addEventListener('click', function() {
+               const form = this.closest('.quiz-form');
+               const questions = form.querySelectorAll('div[data-correct]');
+
+
+               questions.forEach(question => {
+                   const feedbackEl = question;
+                   const name = feedbackEl.previousElementSibling.querySelector('input').name;
+                   const selected = form.querySelector(`input[name="${name}"]:checked`);
+                   const correctAnswer = feedbackEl.getAttribute('data-correct');
+                   const feedbackText = feedbackEl.getAttribute('data-feedback');
+                  
+                   feedbackEl.style.display = 'block';
+
+
+                   if (selected && selected.value === correctAnswer) {
+                       feedbackEl.textContent = 'Bonne réponse !';
+                       feedbackEl.className = 'quiz-feedback correct';
+                   } else {
+                       feedbackEl.textContent = 'Réponse incorrecte. ' + feedbackText;
+                       feedbackEl.className = 'quiz-feedback incorrect';
+                   }
+               });
+              
+               // Ajuster la hauteur de la section dépliable après affichage des réponses
+               const collapsibleContent = form.closest('.collapsible-content');
+               if (collapsibleContent.style.maxHeight) {
+                  collapsibleContent.style.maxHeight = collapsibleContent.scrollHeight + "px";
+               }
+           });
+       });
+   </script>
+</body>
+</html>
